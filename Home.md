@@ -10,6 +10,6 @@
 * Retour d'experience.
 
 ### Idées de démo
-* Jeux
-* Mini app Jeudi Techno
-* Stress test live (nottament sur les Set et le temps constant)
+* Mini Jeux.
+* Mini app Jeudi Techno.
+* Stress test live (nottament sur les Set et le temps constant).
