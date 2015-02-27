@@ -4,11 +4,20 @@
 
 ### Sujets à traiter (dans le désordre)
 * Qu'est-ce que Redis ?
+ * Serveur de donnée structuré, in-memory.
+* Pourquoi ça existe ?
 * Principaux cas d'utilisation.
-* Cas de non-utilisation.
-* les fonctionnalités sympas. (+demo si possible)
+* Comment ? 
+  - Type de structure
+  - autres commandes
+* Detail architecture
+ - développé en c
+ - mono thread
 * Retour d'experience.
-
+* Cas de non-utilisation.
+* Strategie de persistence
+* Scripting in Lua
+* https://try.redis.io
 ### Idées de démo
 * Mini Jeux.
 * Mini app Jeudi Techno.
