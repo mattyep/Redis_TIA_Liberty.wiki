@@ -10,14 +10,14 @@
 * Comment ? 
   - Type de structure
   - autres commandes
+* Cas de non-utilisation.
+* retour d'xp
 * Detail architecture
  - développé en c
  - mono thread
-* Retour d'experience.
-* Cas de non-utilisation.
-* Strategie de persistence
-* Scripting in Lua
-* https://try.redis.io
+ - Strategie de persistence
+- Question ?
+- https://try.redis.io
 ### Idées de démo
 * Mini Jeux.
 * Mini app Jeudi Techno.
